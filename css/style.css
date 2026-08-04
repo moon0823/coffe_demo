@@ -1,0 +1,91 @@
+html,
+body,
+header {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: burlywood;
+    height: 100px;
+    width: 100%;
+    margin-bottom: 1px;
+}
+
+header h1 {
+    color: #003300;
+    font-size: 30px;
+    font-family: "YouYuan", "Microsoft YaHei", Arial, sans-serif;
+    letter-spacing: 2px;
+    position: absolute;
+    top: 20px;
+    left: 50px;
+}
+
+header ul {
+    position: absolute;
+    right: 4vw;
+    top: 30px;
+}
+
+header li {
+    display: inline;
+    margin-right: 2vw;
+}
+
+header a {
+    color: burlywood;
+    background-color: #003300;
+    font-size: 12px;
+    text-decoration: none;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 5px 8px;
+}
+
+header a:hover {
+    border: 2px solid burlywood;
+}
+
+.slogan {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1px;
+}
+
+.slogan h2 {
+    color: #003300;
+    margin-top: 180px;
+    margin-right: 4vw;
+}
+
+.product_intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product_intro div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.product_intro img {
+    margin: 0;
+}
+
+.product_intro h3 {
+    color: #003300;
+    font-family: "YouYuan", "Microsoft YaHei", Arial, sans-serif;
+}
+
+footer {
+    background-color: black;
+    color: gray;
+    font-size: small;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
